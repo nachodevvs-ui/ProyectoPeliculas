@@ -1,0 +1,267 @@
+/* App.css */
+
+/* Reset y fondo */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #2b1055, #7597de);
+  color: #fff;
+}
+
+/* Contenedor principal */
+.home {
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+/* Formulario de búsqueda */
+.search-form {
+  margin-top: 1rem;
+}
+
+.search-form input[type="text"] {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  outline: none;
+}
+
+.search-form input[type="text"]:focus {
+  border-color: #ff9800;
+}
+
+.options {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.options button {
+  padding: 0.5rem 1rem;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.options button:hover {
+  background-color: #e68900;
+}
+
+/* Errores y loading */
+.error {
+  color: #ff4c4c;
+  margin-top: 0.5rem;
+}
+
+.loading {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* Lista de películas */
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 800px;
+}
+
+.movie-item {
+  display: flex;
+  background-color: rgba(0,0,0,0.4);
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.movie-item:hover {
+  transform: scale(1.03);
+  background-color: rgba(0,0,0,0.6);
+}
+
+.movie-item img {
+  width: 120px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background-color: #1e1e1e;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #fff;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.modal-content button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.modal-content button:hover {
+  background-color: #e68900;
+}
+
+/* Aseguramos que la info de la película sea blanca */
+.movie-info, 
+.movie-info h2, 
+.movie-info p {
+  color: #fff;
+}
+
+/* Modal ya está blanco, pero aseguramos subtítulos o párrafos */
+.modal-content h2,
+.modal-content p,
+.modal-content span {
+  color: #fff;
+}
+.movies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.movie-item {
+  cursor: pointer;
+  width: 150px;
+  text-align: center;
+}
+
+.movie-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.movie-title {
+  color: #fff; /* aseguramos letra blanca */
+  margin-top: 0.3rem;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background-color: #222;
+  border-radius: 12px;
+  padding: 2rem;
+  display: flex;
+  max-width: 600px;
+  width: 90%;
+  color: #fff; /* texto blanco */
+}
+
+.modal-content img {
+  width: 200px;
+  border-radius: 8px;
+  margin-right: 1rem;
+}
+
+.modal-info {
+  color: #fff;
+}
+
+.modal-info h2, .modal-info p {
+  color: #fff;
+}
+
+.modal-info button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+}
+/* Título PELISPLAY */
+.title {
+  margin: 0;
+  font-size: 2.5rem;
+  color: #fff; /* letra blanca */
+  font-family: 'Poppins', sans-serif; /* nueva fuente moderna */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5); /* opcional, para resaltar sobre fondo */
+}

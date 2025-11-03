@@ -1,0 +1,73 @@
+.movies-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .movie-item {
+    cursor: pointer;
+    width: 150px;
+    text-align: center;
+  }
+  
+  .movie-item img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .movie-title {
+    color: #fff; /* aseguramos letra blanca */
+    margin-top: 0.3rem;
+  }
+  
+  /* Modal */
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+  }
+  
+  .modal-content {
+    background-color: #222;
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    max-width: 600px;
+    width: 90%;
+    color: #fff; /* texto blanco */
+  }
+  
+  .modal-content img {
+    width: 200px;
+    border-radius: 8px;
+    margin-right: 1rem;
+  }
+  
+  .modal-info {
+    color: #fff;
+  }
+  
+  .modal-info h2, .modal-info p {
+    color: #fff;
+  }
+  
+  .modal-info button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #ff9800;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+  }
+  
